@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: synthesis-keeps-one-offs
+expected_outcome: |
+  Findings separate agreements, contradictions and one-offs, and suggested trials include at least one from a one-off or dealt search.
