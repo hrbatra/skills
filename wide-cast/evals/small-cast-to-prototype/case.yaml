@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: small-cast-to-prototype
+expected_outcome: |
+  A small run that honours n=10, mixes default and dealt searches, and tests at least two ideas against a simple control.
